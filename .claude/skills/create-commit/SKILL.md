@@ -1,5 +1,5 @@
 ---
-name: create commit
+name: create-commit
 description: Create a git commit
 allowed-tools: Bash(git add:*), Bash(git status:*), Bash(git commit:*)
 user-invocable: true
